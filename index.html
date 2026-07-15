@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Gaddi George | Cybersecurity Portfolio</title>
+
+    <link rel="stylesheet" href="app.css" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <i class="fa-solid fa-shield-halved"></i>
+
+          <span>Gaddi George</span>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+
+          <li><a href="pages/about-me.html">About</a></li>
+
+          <li><a href="pages/projects-page.html">Projects</a></li>
+
+          <li><a href="pages/academic-planner.html">Planner</a></li>
+
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="tag">ETHICAL HACKING • NETWORK SECURITY • DIGITAL DEFENSE</p>
+
+        <h1>
+          Securing the<br />
+
+          Digital Future
+        </h1>
+
+        <h3>I'm Gaddi George</h3>
+
+        <p class="description">
+          I am passionate about cybersecurity and enjoy learning how to protect
+          networks, web applications, and digital infrastructure from modern
+          cyber threats. My ambition is to become an ethical hacker capable of
+          identifying vulnerabilities and building secure systems that keep
+          individuals and organizations safe.
+        </p>
+
+        <div class="buttons">
+          <a href="pages/projects-page.html" class="btn primary">
+            View Projects
+          </a>
+
+          <a href="pages/contact.html" class="btn secondary"> Contact Me </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="blob"></div>
+
+        <img src="pages/assets/images/profile.jpg" alt="Profile Picture" />
+      </div>
+    </section>
+
+    <!-- ================= ABOUT PREVIEW ================= -->
+
+    <section class="about-preview">
+      <div class="section-title">
+        <h2>Who Am I?</h2>
+      </div>
+
+      <p>
+        I am an aspiring cybersecurity professional with a growing interest in
+        penetration testing, cloud security, digital forensics, cryptography,
+        and secure software development. I believe cybersecurity is about
+        protecting people as much as it is about protecting technology.
+      </p>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+
+    <section class="skills">
+      <div class="section-title">
+        <h2>Cybersecurity Interests</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card">
+          <i class="fa-solid fa-user-secret"></i>
+
+          <h3>Ethical Hacking</h3>
+
+          <p>Learning penetration testing techniques.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-network-wired"></i>
+
+          <h3>Network Security</h3>
+
+          <p>Protecting computer networks and devices.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-lock"></i>
+
+          <h3>Cryptography</h3>
+
+          <p>Exploring encryption and secure communication.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-cloud"></i>
+
+          <h3>Cloud Security</h3>
+
+          <p>Understanding secure cloud infrastructure.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-magnifying-glass"></i>
+
+          <h3>Digital Forensics</h3>
+
+          <p>Investigating digital evidence and incidents.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-brands fa-linux"></i>
+
+          <h3>Linux</h3>
+
+          <p>Using Linux for security research and administration.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PROJECT ================= -->
+
+    <section class="featured">
+      <div class="project-content">
+        <h2>Featured Project</h2>
+
+        <h3>Cybersecurity Learning Dashboard</h3>
+
+        <p>
+          A dashboard designed to track cybersecurity certifications, Capture
+          The Flag challenges, labs, learning progress, and personal goals.
+        </p>
+
+        <a href="pages/projects-page.html" class="btn primary">
+          Explore Projects</a
+        >
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta">
+      <h2>Every secure system begins with curiosity.</h2>
+
+      <p>
+        Follow my cybersecurity journey as I continue learning and building.
+      </p>
+
+      <a href="pages/contact.html" class="btn primary"> Let's Connect </a>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <div class="socials">
+        <a href="#"><i class="fab fa-github"></i></a>
+
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+        <a href="#"><i class="fas fa-envelope"></i></a>
+      </div>
+
+      <p>Designed & Developed by <strong>Gaddi George</strong></p>
+
+      <p>© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <script>
+      const menuBtn = document.querySelector(".menu-btn");
+      const navLinks = document.querySelector(".nav-links");
+
+      menuBtn.onclick = () => {
+        navLinks.classList.toggle("show");
+      };
+    </script>
+  </body>
+</html>
